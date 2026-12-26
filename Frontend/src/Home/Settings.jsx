@@ -4,9 +4,9 @@ import { FaUser, FaLock, FaGift, FaExclamationTriangle, FaCopy, FaArrowLeft, FaE
 const Settings = ({ user, onBack }) => {
   const [isEditing, setIsEditing] = useState(false);
   const [profileData, setProfileData] = useState({
-    fullName: 'PRITY KUMARI',
+    fullName: 'Sunil Kumar',
     email: 'sunil.2024@mitmeerut.ac.in',
-    mobile: '95238776587'
+    mobile: '9523877658'
   });
 
   const [currentPassword, setCurrentPassword] = useState('');
